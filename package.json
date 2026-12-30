@@ -1,6 +1,6 @@
 {
   "name": "@formulavize/lang-fiz",
-  "version": "2.3.4",
+  "version": "3.0.0",
   "description": "fiz language support for CodeMirror",
   "scripts": {
     "prepack": "run-s build test",
